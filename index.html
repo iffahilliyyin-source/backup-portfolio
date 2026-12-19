@@ -1,233 +1,754 @@
 <!DOCTYPE html>
 <html>
-	<head>
-		<title>Black &amp; White</title>
 
-		<!-- meta -->
-		<meta charset="UTF-8">
-	    <meta name="viewport" content="width=device-width, initial-scale=1">
+<head>
+	<title>Iffah Illiyyin | CSA30203 Network Security E-Portfolio</title>
 
-	    <!-- css -->
-		<link rel="stylesheet" href="css/bootstrap.min.css">
-		<link rel="stylesheet" href="css/ionicons.min.css">
-		<link rel="stylesheet" href="css/pace.css">
-	    <link rel="stylesheet" href="css/custom.css">
+	<!-- meta -->
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 
-	    <!-- js -->
-	    <script src="js/jquery-2.1.3.min.js"></script>
-	    <script src="js/bootstrap.min.js"></script>
-	    <script src="js/pace.min.js"></script>
-	    <script src="js/modernizr.custom.js"></script>
-	</head>
+	<!-- css -->
+	<link rel="stylesheet" href="css/bootstrap.min.css">
+	<link rel="stylesheet" href="css/ionicons.min.css">
+	<link rel="stylesheet" href="css/pace.css">
+	<link rel="stylesheet" href="css/custom.css">
 
-	<body>
-		<div class="container">	
-			<header id="site-header">
-				<div class="row">
-					<div class="col-md-4 col-sm-5 col-xs-8">
-						<div class="logo">
-							<h1><a href="index.html"><b>Black</b> &amp; White</a></h1>
-						</div>
-					</div><!-- col-md-4 -->
-					<div class="col-md-8 col-sm-7 col-xs-4">
-						<nav class="main-nav" role="navigation">
-							<div class="navbar-header">
-  								<button type="button" id="trigger-overlay" class="navbar-toggle">
-    								<span class="ion-navicon"></span>
-  								</button>
-							</div>
+	<!-- js -->
+	<script src="js/jquery-2.1.3.min.js"></script>
+	<script src="js/bootstrap.min.js"></script>
+	<script src="js/pace.min.js"></script>
+	<script src="js/modernizr.custom.js"></script>
 
-							<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-  								<ul class="nav navbar-nav navbar-right">
-    								<li class="cl-effect-11"><a href="index.html" data-hover="Home">Home</a></li>
-    								<li class="cl-effect-11"><a href="full-width.html" data-hover="Blog">Blog</a></li>
-    								<li class="cl-effect-11"><a href="about.html" data-hover="About">About</a></li>
-    								<li class="cl-effect-11"><a href="contact.html" data-hover="Contact">Contact</a></li>
-  								</ul>
-							</div><!-- /.navbar-collapse -->
-						</nav>
-						<div id="header-search-box">
-							<a id="search-menu" href="#"><span id="search-icon" class="ion-ios-search-strong"></span></a>
-							<div id="search-form" class="search-form">
-								<form role="search" method="get" id="searchform" action="#">
-									<input type="search" placeholder="Search" required>
-									<button type="submit"><span class="ion-ios-search-strong"></span></button>
-								</form>				
-							</div>
-						</div>
-					</div><!-- col-md-8 -->
-				</div>
-			</header>
-		</div>
+	<!-- custom portfolio styles -->
+	<style>
+		html {
+			scroll-behavior: smooth;
+		}
 
-		<div class="content-body">
-			<div class="container">
-				<div class="row">
-					<main class="col-md-8">
-						<article class="post post-1">
-							<header class="entry-header">
-								<h1 class="entry-title">
-									<a href="single.html">Adaptive Vs. Responsive Layouts And Optimal Text Readability</a>
-								</h1>
-								<div class="entry-meta">
-									<span class="post-category"><a href="#">Web Design</a></span>
-			
-									<span class="post-date"><a href="#"><time class="entry-date" datetime="2012-11-09T23:15:57+00:00">February 2, 2013</time></a></span>
-			
-									<span class="post-author"><a href="#">Albert Einstein</a></span>
-			
-									<span class="comments-link"><a href="#">4 Comments</a></span>
-								</div>
-							</header>
-							<div class="entry-content clearfix">
-								<p>Responsive web design offers us a way forward, finally allowing us to design for the ebb and flow of things. There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don’t look even slightly.</p>
-								<div class="read-more cl-effect-14">
-									<a href="single.html" class="more-link">Continue reading <span class="meta-nav">→</span></a>
-								</div>
-							</div>
-						</article>
+		.entry-content h3 {
+			font-size: 19px;
+			margin-top: 25px;
+			margin-bottom: 10px;
+			font-weight: 600;
+			color: #222;
+		}
 
-						<article class="post post-2">
-							<header class="entry-header">
-								<h1 class="entry-title">
-									<a href="single.html">Adaptive Vs. Responsive Layouts And Optimal Text Readability</a>
-								</h1>
-								<div class="entry-meta">
-									<span class="post-category"><a href="#">Web Design</a></span>
-			
-									<span class="post-date"><a href="#"><time class="entry-date" datetime="2012-11-09T23:15:57+00:00">February 2, 2013</time></a></span>
-			
-									<span class="post-author"><a href="#">Albert Einstein</a></span>
-			
-									<span class="comments-link"><a href="#">4 Comments</a></span>
-								</div>
-							</header>
-							<div class="entry-content clearfix">
-								<p>Responsive web design offers us a way forward, finally allowing us to design for the ebb and flow of things. There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don’t look even slightly.</p>
-								<div class="read-more cl-effect-14">
-									<a href="single.html" class="more-link">Continue reading <span class="meta-nav">→</span></a>
-								</div>
-							</div>
-						</article>
+		.entry-content ul {
+			padding-left: 20px;
+			margin-bottom: 18px;
+		}
 
-						<article class="post post-3">
-							<header class="entry-header">
-								<h1 class="entry-title">
-									<a href="single.html">Adaptive Vs. Responsive Layouts And Optimal Text Readability</a>
-								</h1>
-								<div class="entry-meta">
-									<span class="post-category"><a href="#">Web Design</a></span>
-			
-									<span class="post-date"><a href="#"><time class="entry-date" datetime="2012-11-09T23:15:57+00:00">February 2, 2013</time></a></span>
-			
-									<span class="post-author"><a href="#">Albert Einstein</a></span>
-			
-									<span class="comments-link"><a href="#">4 Comments</a></span>
-								</div>
-							</header>
-							<div class="entry-content clearfix">
-								<p>Responsive web design offers us a way forward, finally allowing us to design for the ebb and flow of things. There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don’t look even slightly.</p>
-								<div class="read-more cl-effect-14">
-									<a href="single.html" class="more-link">Continue reading <span class="meta-nav">→</span></a>
-								</div>
-							</div>
-						</article>
+		.entry-content li {
+			margin-bottom: 8px;
+			line-height: 1.7;
+		}
 
-						<article class="post post-4">
-							<header class="entry-header">
-								<h1 class="entry-title">
-									<a href="single.html">Adaptive Vs. Responsive Layouts And Optimal Text Readability</a>
-								</h1>
-								<div class="entry-meta">
-									<span class="post-category"><a href="#">Web Design</a></span>
-			
-									<span class="post-date"><a href="#"><time class="entry-date" datetime="2012-11-09T23:15:57+00:00">February 2, 2013</time></a></span>
-			
-									<span class="post-author"><a href="#">Albert Einstein</a></span>
-			
-									<span class="comments-link"><a href="#">4 Comments</a></span>
-								</div>
-							</header>
-							<div class="entry-content clearfix">
-								<p>Responsive web design offers us a way forward, finally allowing us to design for the ebb and flow of things. There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don’t look even slightly.</p>
-								<div class="read-more cl-effect-14">
-									<a href="single.html" class="more-link">Continue reading <span class="meta-nav">→</span></a>
-								</div>
-							</div>
-						</article>
-					</main>
-					<aside class="col-md-4">
-						<div class="widget widget-recent-posts">		
-							<h3 class="widget-title">Recent Posts</h3>		
-							<ul>
-								<li>
-									<a href="#">Adaptive Vs. Responsive Layouts And Optimal Text Readability</a>
-								</li>
-								<li>
-									<a href="#">Web Design is 95% Typography</a>
-								</li>
-								<li>
-									<a href="#">Paper by FiftyThree</a>
-								</li>
-							</ul>
-						</div>
-						<div class="widget widget-archives">		
-							<h3 class="widget-title">Archives</h3>		
-							<ul>
-								<li>
-									<a href="#">November 2014</a>
-								</li>
-								<li>
-									<a href="#">September 2014</a>
-								</li>
-								<li>
-									<a href="#">January 2013</a>
-								</li>
-							</ul>
-						</div>
+		.career-box {
+			background: #f9f9f9;
+			border-left: 3px solid #222;
+			padding: 18px 20px;
+			margin-bottom: 22px;
+		}
 
-						<div class="widget widget-category">		
-							<h3 class="widget-title">Category</h3>		
-							<ul>
-								<li>
-									<a href="#">Web Design</a>
-								</li>
-								<li>
-									<a href="#">Web Development</a>
-								</li>
-								<li>
-									<a href="#">SEO</a>
-								</li>
-							</ul>
-						</div>
-					</aside>
-				</div>
-			</div>
-		</div>
-		<footer id="site-footer">
-			<div class="container">
-				<div class="row">
-					<div class="col-md-12">
-						<p class="copyright">&copy; 2014 ThemeWagon.com</p>
+		.career-box h3 {
+			margin-top: 0;
+		}
+
+		.table th {
+			background-color: #222;
+			color: #fff;
+			font-weight: 600;
+		}
+
+		.table td,
+		.table th {
+			vertical-align: middle !important;
+			font-size: 14px;
+			line-height: 1.5;
+		}
+
+		.gap-tag {
+			display: inline-block;
+			padding: 2px 8px;
+			font-size: 12px;
+			font-weight: 600;
+			border: 1px solid #222;
+		}
+
+		.gap-major {
+			background: #222;
+			color: #fff;
+		}
+
+		.gap-mod {
+			background: #666;
+			color: #fff;
+			border-color: #666;
+		}
+
+		.gap-minor {
+			background: #fff;
+			color: #222;
+		}
+	</style>
+</head>
+
+<body>
+	<div class="container">
+		<header id="site-header">
+			<div class="row">
+				<div class="col-md-4 col-sm-5 col-xs-8">
+					<div class="logo">
+						<h1><a href="index.html"><b>Iffah Illiyyin</b> </a></h1>
 					</div>
+				</div><!-- col-md-4 -->
+				<div class="col-md-8 col-sm-7 col-xs-4">
+					<nav class="main-nav" role="navigation">
+						<div class="navbar-header">
+							<button type="button" id="trigger-overlay" class="navbar-toggle">
+								<span class="ion-navicon"></span>
+							</button>
+						</div>
+
+						<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+							<ul class="nav navbar-nav navbar-right">
+								<li class="cl-effect-11"><a href="#section-a" data-hover="About">About</a></li>
+								<li class="cl-effect-11"><a href="#section-b" data-hover="Careers">Careers</a></li>
+								<li class="cl-effect-11"><a href="#section-c" data-hover="DFIR">DFIR</a></li>
+								<li class="cl-effect-11"><a href="#section-e" data-hover="Skills &amp; Plan">Skills
+										&amp; Plan</a></li>
+								<li class="cl-effect-11"><a href="#section-g" data-hover="Reflection">Reflection</a>
+								</li>
+							</ul>
+						</div><!-- /.navbar-collapse -->
+					</nav>
+				</div><!-- col-md-8 -->
+			</div>
+		</header>
+	</div>
+
+	<div class="content-body">
+		<div class="container">
+			<div class="row">
+				<main class="col-md-8">
+
+					<!-- SECTION A -->
+					<article id="section-a" class="post post-1">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-a">My Academic Background, Interests &amp; Career Direction</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-a">Profile &amp; Direction</a></span>
+								<span class="post-date"><a href="#section-a"><time class="entry-date"
+											datetime="2026-12-19">CSA30203 E-Portfolio</time></a></span>
+								<span class="post-author"><a href="#section-a">Iffah Illiyyin</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<p>I am a final-year undergraduate student pursuing a <strong>Bachelor’s in Computer Science
+								majoring in Software Development</strong>. Throughout my degree, I have built a
+								foundation in programming, database engineering, and core security principles,
+								developing a strong curiosity for how systems behave internally, especially when
+								diagnosing failures or tracing security incidents.</p>
+
+							<h3>Computing Areas That Interest Me</h3>
+							<ul>
+								<li>Software Development &amp; System Architecture</li>
+								<li>Digital Investigation &amp; Incident Analysis</li>
+								<li>Database Systems, Big Data Engineering &amp; Data Analytics</li>
+								<li>Artificial Intelligence Applications in Cybersecurity</li>
+							</ul>
+
+							<h3>Existing Technical &amp; Personal Skills</h3>
+							<ul>
+								<li><strong>Programming &amp; Web Development:</strong> Python, JavaScript, Dart, C, and
+									HTML.</li>
+								<li><strong>Databases:</strong> MySQL, relational database design, and basic query
+									optimization.</li>
+								<li><strong>Security &amp; Networking Basics:</strong> Core cryptography concepts
+									(symmetric/asymmetric encryption, hashing, SSL/TLS) and foundational networking
+									protocols.</li>
+								<li><strong>Personal &amp; Professional Skills:</strong> Analytical and critical
+									thinking, problem-solving, teamwork and collaboration, effective communication, time
+									management, and adaptability.</li>
+							</ul>
+
+							<h3>Preferred Type of Work &amp; Initial Career Aspiration</h3>
+							<p>I enjoy <strong>investigative, analytical, and system-building work</strong> especially roles that
+								involve examining data, uncovering root causes, and understanding the complete picture
+								behind an event. My initial career aspiration after graduating is to begin in a junior
+								software development, database, or security operations role to gain practical production
+								experience, with the focused goal of specializing as a <strong>Digital Forensics &amp;
+									Incident Response (DFIR) Analyst</strong>.</p>
+						</div>
+					</article>
+
+					<!-- SECTION B -->
+					<article id="section-b" class="post post-2">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-b">Security-Related Computing Career Exploration</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-b">Industry Research</a></span>
+								<span class="post-date"><a href="#section-b"><time class="entry-date"
+											datetime="2026-12-19">3 Career Pathways</time></a></span>
+								<span class="post-author"><a href="#section-b">JobStreet Malaysia Data</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<p>Based on active Malaysian industry job postings (JobStreet Malaysia, accessed December
+								2026), I investigated three security-relevant computing career pathways:</p>
+
+							<div class="career-box">
+								<h3>1. Digital Forensics &amp; Incident Response (DFIR) Analyst</h3>
+								<p><strong>Reference Listing:</strong> DFIR Analyst &mdash; S Squad Sdn. Bhd. (Kuala
+									Lumpur)</p>
+								<ul>
+									<li><strong>Main Responsibilities:</strong> Investigate cybersecurity incidents
+										including malware infections, ransomware, phishing, and insider threats;
+										collect, preserve, and analyze digital evidence across endpoints, servers, cloud
+										environments, and network logs while maintaining chain of custody; perform disk,
+										memory, and network forensics; conduct root cause analysis and write detailed
+										incident investigation reports.</li>
+									<li><strong>Technical Skills:</strong> Windows and Linux internals, networking
+										fundamentals, MITRE ATT&amp;CK &amp; Cyber Kill Chain, SIEM platforms (Splunk,
+										Microsoft Sentinel, QRadar, Elastic), EDR tools (CrowdStrike, Microsoft
+										Defender), forensic suites (Autopsy, FTK, EnCase, Volatility, Wireshark, KAPE),
+										and Python/PowerShell scripting.</li>
+									<li><strong>Personal / Professional Skills:</strong> Investigative curiosity,
+										attention to detail, cross-team collaboration (SOC, IT, Threat Intelligence, and
+										Legal teams), structured technical report writing, and working calmly under
+										pressure.</li>
+									<li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in
+										Computer Science, Cybersecurity, or Digital Forensics; certifications such as
+										CompTIA Security+, Blue Team Level 1 (BTL1), GIAC Certified Forensic Examiner
+										(GCFE), or EC-Council CHFI.</li>
+									<li><strong>Possible Industries:</strong> Cybersecurity consulting firms, Managed
+										Security Service Providers (MSSPs), financial institutions, telecommunications,
+										and law enforcement/government agencies.</li>
+									<li><strong>Career Progression:</strong> Junior SOC / Incident Responder &rarr; DFIR
+										Analyst &rarr; Senior DFIR Specialist / Threat Hunter &rarr; Incident Response
+										Manager / Head of Cyber Forensics.</li>
+								</ul>
+							</div>
+
+							<div class="career-box">
+								<h3>2. Database Engineer / Database Security Specialist</h3>
+								<p><strong>Reference Listing:</strong> Database Engineer &mdash; AmBank Group
+									(Damansara, Selangor)</p>
+								<ul>
+									<li><strong>Main Responsibilities:</strong> Maintain and enforce data access
+										controls, apply database security patches, and support compliance and audit
+										requirements; protect the confidentiality, integrity, and availability (CIA) of
+										production and non-production database environments; perform query tuning,
+										performance optimization, and disaster recovery operations.</li>
+									<li><strong>Technical Skills:</strong> Relational and NoSQL databases (Oracle,
+										MySQL, PostgreSQL, SQL Server, DB2), SQL query optimization, ETL and data
+										warehousing, high-availability clustering, secure coding practices, automation
+										scripting (Python, Shell, PowerShell), and backup/recovery tools.</li>
+									<li><strong>Personal / Professional Skills:</strong> Strong analytical
+										troubleshooting, working under tight timelines in 24/7 enterprise environments,
+										SOP documentation, and cross-functional collaboration with developers and
+										auditors.</li>
+									<li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in IT or
+										Computer Science; Oracle Certified Professional (OCP), Microsoft Certified:
+										Azure Database Administrator, MySQL DBA, or CompTIA Security+.</li>
+									<li><strong>Possible Industries:</strong> Banking and financial services,
+										healthcare, e-commerce, telecommunications, and cloud service providers.</li>
+									<li><strong>Career Progression:</strong> Junior DBA / Database Engineer &rarr;
+										Senior Database Engineer / Database Security Specialist &rarr; Lead Data
+										Architect &rarr; Head of Data Infrastructure.</li>
+								</ul>
+							</div>
+
+							<div class="career-box">
+								<h3>3. Secure Software Developer (Application Security Focus)</h3>
+								<p><strong>Reference Listing:</strong> Junior Software Developer &mdash; Direct Access
+									Solutions Sdn. Bhd. (Kuala Lumpur)</p>
+								<ul>
+									<li><strong>Main Responsibilities:</strong> Design, build, and maintain clean,
+										testable frontend and backend product features; critically review code—including
+										AI-assisted code—to eliminate logic flaws and security vulnerabilities before
+										deployment; implement secure authentication, API integrations, and input
+										validation across the SDLC.</li>
+									<li><strong>Technical Skills:</strong> Programming languages (Python, Java, C#,
+										JavaScript), REST APIs, Git version control, relational databases (SQL), secure
+										coding standards (OWASP Top 10), and AI-assisted development/code review tools.
+									</li>
+									<li><strong>Personal / Professional Skills:</strong> Curiosity and continuous
+										learning, critical judgment when auditing generated code, accountability, clear
+										communication of blockers, and agile teamwork.</li>
+									<li><strong>Qualifications &amp; Certifications:</strong> Bachelor’s degree in
+										Computer Science or Software Engineering; verified GitHub project portfolio;
+										certifications such as CompTIA Security+ or Certified Secure Software Lifecycle
+										Professional (CSSLP).</li>
+									<li><strong>Possible Industries:</strong> Fintech and trading platforms, software
+										houses, SaaS companies, e-commerce, and enterprise IT departments.</li>
+									<li><strong>Career Progression:</strong> Junior Software Developer &rarr; Mid/Senior
+										Full-Stack Developer &rarr; Application Security (AppSec) / DevSecOps Engineer
+										&rarr; Software Security Architect.</li>
+								</ul>
+							</div>
+						</div>
+					</article>
+
+					<!-- SECTION C -->
+					<article id="section-c" class="post post-3">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-c">My Selected Career &amp; Its Relevance to Network Security</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-c">Selected Career</a></span>
+								<span class="post-date"><a href="#section-c"><time class="entry-date"
+											datetime="2026-12-19">DFIR Analyst</time></a></span>
+								<span class="post-author"><a href="#section-c">Network Security Fit</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<h3>Why I Selected This Career &amp; Alignment with My Interests</h3>
+							<p>I selected the <strong>Digital Forensics &amp; Incident Response (DFIR) Analyst</strong>
+								pathway because its primary purpose is investigating <em>why</em> and <em>how</em>
+								security incidents happened. As a naturally inquisitive person, I enjoy piecing together
+								technical clues, finding root causes, and reconstructing the complete picture of an
+								event rather than merely applying surface fixes.</p>
+
+							<h3>Connection to My Academic Background</h3>
+							<p>My Bachelor’s in Computer Science (Software Development) gives me a strong foundation for
+								digital forensics. Knowing how applications are written in C, Python, and JavaScript
+								helps me analyze suspicious scripts and recognize abnormal software behavior.
+								Additionally, my coursework in MySQL, database design, and data analytics directly
+								supports forensic work, where investigators must query massive event logs, inspect
+								application SQLite databases, and extract patterns from complex datasets.</p>
+
+							<h3>Relevance to Network Security &amp; Key Security Responsibilities</h3>
+							<p>Cyberattacks rarely stay isolated on a single workstation; attackers traverse networks to
+								escalate privileges and exfiltrate data. Network security is integral to digital
+								forensics because packet captures (PCAPs), firewall logs, DNS requests, and intrusion
+								detection alerts provide the visibility needed to trace an attacker’s entry vector and
+								lateral movement. Key security responsibilities include:</p>
+							<ul>
+								<li>Collecting and preserving volatile (RAM) and non-volatile (disk) evidence while
+									maintaining strict legal <strong>chain of custody</strong>.</li>
+								<li>Analyzing network traffic captures and SIEM/EDR logs to reconstruct attack timelines
+									using frameworks like MITRE ATT&amp;CK.</li>
+								<li>Supporting incident containment, malware eradication, and post-incident system
+									hardening.</li>
+								<li>Preparing clear, objective forensic investigation reports for technical, management,
+									and legal teams.</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- SECTION D -->
+					<article id="section-d" class="post post-4">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-d">Future Prospects &amp; Emerging Developments</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-d">Future Outlook</a></span>
+								<span class="post-date"><a href="#section-d"><time class="entry-date"
+											datetime="2026-12-19">AI &amp; Cloud/IoT Trends</time></a></span>
+								<span class="post-author"><a href="#section-d">Industry Evolution</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<h3>1. Artificial Intelligence &amp; Cybersecurity Automation</h3>
+							<ul>
+								<li><strong>How It Will Change the Career:</strong> Attackers increasingly leverage AI
+									to generate polymorphic malware, automate reconnaissance, and produce convincing
+									phishing or deepfake media. Meanwhile, enterprise networks generate far too much
+									telemetry for manual review, shifting DFIR workflows toward AI-assisted triage and
+									automated artifact collection.</li>
+								<li><strong>New Knowledge &amp; Skills Needed:</strong> Analysts must learn to write
+									automation scripts (Python/PowerShell) for rapid evidence collection, critically
+									validate AI-generated SIEM/EDR alerts without over-relying on them, and develop
+									skills in <strong>media/deepfake forensics</strong> to verify digital authenticity.
+								</li>
+							</ul>
+
+							<h3>2. Cloud Computing &amp; IoT Expansion</h3>
+							<ul>
+								<li><strong>How It Will Change the Career:</strong> Traditional forensics focused on
+									seizing physical hard drives. As businesses migrate workloads to ephemeral cloud
+									containers (AWS, Azure) and deploy connected IoT devices, digital evidence becomes
+									distributed, short-lived, and inaccessible via physical disk imaging.</li>
+								<li><strong>New Knowledge &amp; Skills Needed:</strong> DFIR analysts will need
+									expertise in <strong>cloud forensics</strong>—acquiring virtual machine snapshots,
+									auditing cloud control-plane logs (e.g., AWS CloudTrail, Azure Monitor), and tracing
+									API-level intrusions—alongside embedded/IoT device extraction.</li>
+							</ul>
+						</div>
+					</article>
+
+					<!-- SECTION E -->
+					<article id="section-e" class="post post-5">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-e">Transferable Skills &amp; Competency Gaps</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-e">Readiness Evaluation</a></span>
+								<span class="post-date"><a href="#section-e"><time class="entry-date"
+											datetime="2026-12-19">Skills Matrix</time></a></span>
+								<span class="post-author"><a href="#section-e">Self-Assessment</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<p>Evaluating my current capabilities against real-world DFIR Analyst requirements (such as
+								the S Squad Sdn. Bhd. listing) highlights several transferable strengths alongside
+								targeted technical gaps:</p>
+
+							<div class="table-responsive">
+								<table class="table table-bordered table-hover">
+									<thead>
+										<tr>
+											<th>Career Requirement</th>
+											<th>My Current Capability</th>
+											<th>Evidence</th>
+											<th>Gap</th>
+											<th>Improvement Needed</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td><strong>Programming &amp; Scripting</strong></td>
+											<td>Intermediate</td>
+											<td>Python, C, JS, Dart coursework &amp; coding projects</td>
+											<td><span class="gap-tag gap-minor">Minor</span></td>
+											<td>Writing Python &amp; PowerShell scripts for automated log parsing and
+												artifact extraction</td>
+										</tr>
+										<tr>
+											<td><strong>Database Knowledge</strong></td>
+											<td>Intermediate</td>
+											<td>MySQL design &amp; query optimization labs</td>
+											<td><span class="gap-tag gap-minor">Minor</span></td>
+											<td>Inspecting forensic SQLite artifacts (browser/OS databases) and
+												recovering deleted records</td>
+										</tr>
+										<tr>
+											<td><strong>Data Analytics &amp; Problem Solving</strong></td>
+											<td>Intermediate</td>
+											<td>Data analytics coursework &amp; software debugging</td>
+											<td><span class="gap-tag gap-minor">Minor</span></td>
+											<td>Correlating large-scale security events in SIEM platforms
+												(Splunk/Elastic)</td>
+										</tr>
+										<tr>
+											<td><strong>Teamwork &amp; Communication</strong></td>
+											<td>Upper Intermediate</td>
+											<td>Group software development projects &amp; presentations</td>
+											<td><span class="gap-tag gap-minor">Minor</span></td>
+											<td>Drafting formal, legally defensible forensic investigation reports</td>
+										</tr>
+										<tr>
+											<td><strong>Network Traffic &amp; Packet Analysis</strong></td>
+											<td>Beginner</td>
+											<td>Basic networking &amp; cryptography modules</td>
+											<td><span class="gap-tag gap-mod">Moderate</span></td>
+											<td>Deep packet inspection in Wireshark and analyzing intrusion/firewall
+												logs</td>
+										</tr>
+										<tr>
+											<td><strong>Disk, Memory &amp; EDR Forensics</strong></td>
+											<td>Beginner / None</td>
+											<td>Theoretical network security concepts</td>
+											<td><span class="gap-tag gap-major">Major</span></td>
+											<td>Hands-on proficiency with Autopsy, FTK Imager, Volatility, and MITRE
+												ATT&amp;CK mapping</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</article>
+
+					<!-- SECTION F -->
+					<article id="section-f" class="post post-6">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-f">My Personal Career Development Plan</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-f">Action Plan</a></span>
+								<span class="post-date"><a href="#section-f"><time class="entry-date"
+											datetime="2026-12-19">9-Month Roadmap</time></a></span>
+								<span class="post-author"><a href="#section-f">Measurable Goals</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<p>To bridge my competency gaps over the next nine months as I transition from final-year
+								student to graduate candidate, I have developed the following actionable plan:</p>
+
+							<div class="table-responsive">
+								<table class="table table-bordered table-hover">
+									<thead>
+										<tr>
+											<th>Goal</th>
+											<th>Action &amp; Learning Activities</th>
+											<th>Expected Evidence</th>
+											<th>Timeline</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr>
+											<td><strong>Close disk &amp; memory forensics gap</strong></td>
+											<td>Complete practical labs using <strong>Autopsy</strong>, <strong>FTK
+													Imager</strong>, and <strong>Volatility</strong> via TryHackMe
+												(Digital Forensics &amp; SOC Level 1 paths) and LetsDefend.</td>
+											<td>TryHackMe completion badges &amp; lab write-ups</td>
+											<td>Months 1&ndash;3</td>
+										</tr>
+										<tr>
+											<td><strong>Build network packet analysis skills</strong></td>
+											<td>Practice inspecting malicious PCAP files, C2 traffic, and DNS tunneling
+												in <strong>Wireshark</strong>.</td>
+											<td>Annotated Wireshark investigation case study on portfolio</td>
+											<td>Months 2&ndash;4</td>
+										</tr>
+										<tr>
+											<td><strong>Earn foundational security certification</strong></td>
+											<td>Study for and pass <strong>CompTIA Security+</strong> (or Blue Team
+												Level 1) to validate incident response and network security
+												fundamentals.</td>
+											<td>Official certification badge &amp; exam score report</td>
+											<td>Months 4&ndash;6</td>
+										</tr>
+										<tr>
+											<td><strong>Develop forensic portfolio project</strong></td>
+											<td>Build a Python log-parsing script that detects suspicious login/network
+												anomalies and write a mock DFIR investigation report.</td>
+											<td>Public GitHub repository &amp; downloadable PDF report</td>
+											<td>Months 5&ndash;7</td>
+										</tr>
+										<tr>
+											<td><strong>Gain industry &amp; professional exposure</strong></td>
+											<td>Attend local Malaysian cybersecurity meetups (e.g., OWASP Malaysia /
+												CyberDSA) and apply for SOC/DFIR graduate or internship roles.</td>
+											<td>Updated CV, LinkedIn profile, &amp; event reflection notes</td>
+											<td>Months 6&ndash;9</td>
+										</tr>
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</article>
+
+					<!-- SECTION G -->
+					<article id="section-g" class="post post-7">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-g">Personal Reflection</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-g">Self-Reflection</a></span>
+								<span class="post-date"><a href="#section-g"><time class="entry-date"
+											datetime="2026-12-19">Key Takeaways</time></a></span>
+								<span class="post-author"><a href="#section-g">Iffah Illiyyin</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<p><strong>What I Learned About My Selected Career:</strong> Researching real DFIR job
+								postings revealed that digital forensics requires far more than technical curiosity—it
+								demands strict legal discipline (maintaining chain of custody), systematic correlation
+								across disk, RAM, database, and network artifacts, and the ability to write clear
+								reports for non-technical stakeholders.</p>
+
+							<p><strong>How My Understanding of Network Security Changed:</strong> Previously, I viewed
+								network security primarily through preventative measures like encryption, firewalls, and
+								secure coding. Through this exploration, I now understand network security equally as
+								<strong>visibility and traceability</strong>: without proper packet capture, logging,
+								and monitoring, investigators cannot reconstruct how an intrusion occurred.
+							</p>
+
+							<p><strong>Existing Skills Helping Me Enter This Career:</strong> My strongest entry
+								advantages are my <strong>Python programming</strong> background (useful for automating
+								log parsing), my <strong>MySQL and data analytics</strong> experience (essential for
+								querying large event datasets), and my persistent, analytical approach to debugging
+								complex problems.</p>
+
+							<p><strong>My Most Important Competency Gap:</strong> My largest gap is hands-on experience
+								with industry-standard forensic tools—specifically disk imaging (Autopsy/FTK), memory
+								analysis (Volatility), and SIEM/EDR platforms—because my Software Development degree
+								emphasized building applications rather than investigating breaches.</p>
+
+							<p><strong>First Action I Am Committed to Taking:</strong> Within the next two weeks, I will
+								complete my ongoing Huawei ICT Academy modules in <strong>HCIA-Big Data V3.5</strong>
+								and <strong>Artificial Intelligence Fundamentals</strong> to earn my official
+								certificates before transitioning into dedicated network packet analysis labs.</p>
+						</div>
+					</article>
+
+					<!-- SECTION H -->
+					<article id="section-h" class="post post-8">
+						<header class="entry-header">
+							<h1 class="entry-title">
+								<a href="#section-h">Supporting Evidence &amp; References</a>
+							</h1>
+							<div class="entry-meta">
+								<span class="post-category"><a href="#section-h">Evidence &amp; Citations</a></span>
+								<span class="post-date"><a href="#section-h"><time class="entry-date"
+											datetime="2026-12-19">Verified Sources</time></a></span>
+								<span class="post-author"><a href="#section-h">References</a></span>
+							</div>
+						</header>
+						<div class="entry-content clearfix">
+							<h3>1. Primary Job Market Evidence (JobStreet Malaysia, Accessed December 2026)</h3>
+							<ul>
+								<li><strong>DFIR Analyst Job Listing:</strong> S Squad Sdn. Bhd., <em>Digital Forensics
+										&amp; Incident Response (DFIR) Analyst</em>, Kuala Lumpur. <a
+										href="assets/job-dfir-analyst-ssquad.pdf" target="_blank">[View PDF]</a></li>
+								<li><strong>Database Engineer Job Listing:</strong> AmBank Group, <em>Database
+										Engineer</em>, Damansara, Selangor. <a
+										href="assets/job-database-engineer-ambank.pdf" target="_blank">[View PDF]</a>
+								</li>
+								<li><strong>Software Developer Job Listing:</strong> Direct Access Solutions Sdn. Bhd.,
+									<em>Junior Software Developer</em>, Kuala Lumpur. <a
+										href="assets/job-junior-sw-dev-directaccess.pdf" target="_blank">[View PDF]</a>
+								</li>
+							</ul>
+
+							<h3>2. Certifications, Technical Training &amp; Project Artifacts</h3>
+							<ul>
+								<li><strong>Huawei ICT Academy &ndash; HCIA-Big Data V3.5 Course (In Progress /
+										Enrolled):</strong> Portal record demonstrating ongoing training in big data and
+									analytical processing. <a href="assets/course-hcia-big-data.png"
+										target="_blank">[View Portal Screenshot]</a></li>
+
+								<li><strong>Huawei ICT Academy &ndash; Artificial Intelligence Fundamentals Course (In
+										Progress / Enrolled):</strong> Portal record showing foundational AI coursework
+									relevant to modern security automation. <a href="assets/course-ai-fundamentals.png"
+										target="_blank">[View Portal Screenshot]</a></li>
+
+								<li><strong>Enhancing Professional Readiness with AI Certificate:</strong> Practical
+									training in leveraging AI tools responsibly in professional workflows. <a
+										href="assets/cert-ai-readiness.pdf" target="_blank">[View Certificate PDF]</a>
+								</li>
+
+								<li><strong>Microsoft Excel Workshop Certificate:</strong> Data organization,
+									spreadsheet modeling, and analytical reporting skills. <a
+										href="assets/cert-excel-workshop.pdf" target="_blank">[View Certificate PDF]</a>
+								</li>
+
+								<li><strong>Big Data Engineering Workshop (DSEP 2026) &ndash; Universiti Teknologi
+										Malaysia (UTM), 26&ndash;30 October 2026:</strong> Registration proof for an
+									intensive 5-day workshop covering big data engineering workflows and large-scale
+									data processing. <a href="assets/workshop-big-data-utm-2026.png"
+										target="_blank">[View Registration Screenshot]</a> <a
+										href="assets/workshop-big-data-group.jpeg" target="_blank">[Group Photo]</a>
+								</li>
+
+								<li><strong>Cybersecurity &amp; AI Workshop &ndash; &ldquo;How Hackers Break into
+										AI&rdquo;:</strong> Hands-on exposure to AI attack vectors and offensive
+									security concepts. <a href="assets/workshop-hackers-ai-poster.jpg"
+										target="_blank">[Poster]</a> &bull; <a href="assets/workshop-hackers-ai-1.jpg"
+										target="_blank">[Workshop Screenshot 1]</a> &bull; <a
+										href="assets/workshop-hackers-ai-2.jpg" target="_blank">[Workshop Screenshot
+										2]</a>
+								</li>
+
+								<li><strong>Community &amp; Industry Engagement &ndash; GNOME Asia Summit 2026 (31 Oct
+										&ndash; 2 Nov 2026):</strong> Participation in open-source Linux/desktop
+									ecosystem conference. <a href="assets/event-gnome-asia-2026.png"
+										target="_blank">[Event Overview]</a> &bull; <a
+										href="assets/event-gnome-group.jpeg" target="_blank">[Conference Photo]</a></li>
+							</ul>
+
+							<h3>3. Academic &amp; Industry References</h3>
+							<ul>
+								<li>National Institute of Standards and Technology (NIST). (2024). <em>Workforce
+										Framework for Cybersecurity (NICE Framework) &ndash; Digital Forensics &amp;
+										Incident Response Roles</em>. U.S. Department of Commerce.</li>
+								<li>MITRE Corporation. (2025). <em>MITRE ATT&amp;CK Enterprise Matrix</em>. Available
+									at: <a href="https://attack.mitre.org/"
+										target="_blank">https://attack.mitre.org/</a></li>
+								<li>OWASP Foundation. (2025). <em>OWASP Top Ten Web Application Security Risks</em>.
+									Available at: <a href="https://owasp.org/www-project-top-ten/"
+										target="_blank">https://owasp.org/www-project-top-ten/</a></li>
+							</ul>
+						</div>
+					</article>
+
+				</main>
+
+				<aside class="col-md-4">
+					<div class="widget widget-recent-posts">
+						<h3 class="widget-title">Candidate Profile</h3>
+						<ul>
+							<li><strong>Name:</strong> Iffah Illiyyin Binti Mohd Jawali</li>
+							<li><strong>Programme:</strong> B.Sc. Computer Science (Software Development) &mdash; Final
+								Year (Semester 5)</li>
+							<li><strong>Course:</strong> CSA30203 Special Topics in Computer Network Security</li>
+							<li><strong>Target Pathway:</strong> Digital Forensics &amp; Incident Response (DFIR)
+								Analyst</li>
+							<li><strong>GitHub:</strong> <a href="https://github.com/iffahilliyyin-source"
+									target="_blank">@iffahilliyyin-source</a></li>
+							<li><strong>LinkedIn:</strong> <a
+									href="https://www.linkedin.com/in/iffah-illiyyin-mohd-jawali-95b121433/"
+									target="_blank">Iffah Illiyyin Mohd Jawali</a></li>
+						</ul>
+					</div>
+
+					<div class="widget widget-archives">
+						<h3 class="widget-title">Portfolio Sections</h3>
+						<ul>
+							<li><a href="#section-a">Academic Background &amp; Direction</a></li>
+							<li><a href="#section-b">Career Exploration</a></li>
+							<li><a href="#section-c">Selected Career &amp; Security Fit</a></li>
+							<li><a href="#section-d">Future Prospects &amp; Trends</a></li>
+							<li><a href="#section-e">Transferable Skills &amp; Gaps</a></li>
+							<li><a href="#section-f">Personal Development Plan</a></li>
+							<li><a href="#section-g">Personal Reflection</a></li>
+							<li><a href="#section-h">Supporting Evidence &amp; References</a></li>
+						</ul>
+					</div>
+
+					<div class="widget widget-category">
+						<h3 class="widget-title">Core Tech Stack</h3>
+						<ul>
+							<li>Python, C, JavaScript, Dart &amp; HTML</li>
+							<li>MySQL &amp; Query Optimization</li>
+							<li>Cryptography Fundamentals</li>
+							<li>Data Analytics &amp; Git/GitHub</li>
+						</ul>
+					</div>
+				</aside>
+			</div>
+		</div>
+	</div>
+
+	<footer id="site-footer">
+		<div class="container">
+			<div class="row">
+				<div class="col-md-12">
+					<p class="copyright">&copy; 2026 Iffah Illiyyin &mdash; CSA30203 Special Topics in Computer Network
+						Security E-Portfolio</p>
 				</div>
 			</div>
-		</footer>
-
-		<!-- Mobile Menu -->
-		<div class="overlay overlay-hugeinc">
-			<button type="button" class="overlay-close"><span class="ion-ios-close-empty"></span></button>
-			<nav>
-				<ul>
-					<li><a href="index.html">Home</a></li>
-					<li><a href="full-width.html">Blog</a></li>
-					<li><a href="about.html">About</a></li>
-					<li><a href="contact.html">Contact</a></li>
-				</ul>
-			</nav>
 		</div>
+	</footer>
 
-		<script src="js/script.js"></script>
+	<!-- Mobile Menu -->
+	<div class="overlay overlay-hugeinc">
+		<button type="button" class="overlay-close"><span class="ion-ios-close-empty"></span></button>
+		<nav>
+			<ul>
+				<li><a href="#section-a">About</a></li>
+				<li><a href="#section-b">Careers</a></li>
+				<li><a href="#section-c">DFIR</a></li>
+				<li><a href="#section-e">Skills &amp; Plan</a></li>
+				<li><a href="#section-g">Reflection</a></li>
+			</ul>
+		</nav>
+	</div>
 
-	</body>
+	<script src="js/script.js"></script>
+
+</body>
+
 </html>
